@@ -1,0 +1,52 @@
+{
+  "info": {
+    "_postman_id": "b55c5ff6-ef99-4bdd-80b3-7ab2a3018bb3",
+    "name": "AI Buddy API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "API endpoints for AI Buddy conversational assistant"
+  },
+  "item": [
+    {
+      "name": "AI Buddy Greet",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"student_id\": 2\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/ai_buddy_greet",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["ai_buddy_greet"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "AI Buddy Full Conversation",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"student_id\": 2,\n  \"messages\": [\n    { \"role\": \"assistant\", \"content\": \"Hey! I am your learning buddy.\" },\n    { \"role\": \"user\", \"content\": \"Teach me Git basics.\" }\n  ]\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/ai_buddy_chat",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["ai_buddy_chat"]
+        }
+      },
+      "response": []
+    }
+  ]
+}

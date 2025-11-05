@@ -13,7 +13,7 @@ COPY . /app/
 
 # Install dependencies
 RUN pip install --no-cache-dir --upgrade pip \
-    && pip install --no-cache-dir fastapi uvicorn psycopg2-binary python-dotenv
+    && pip install --no-cache-dir -r requirements.txt
 
 # Expose the API port
 EXPOSE 8000
