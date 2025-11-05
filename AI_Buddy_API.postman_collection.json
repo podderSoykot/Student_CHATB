@@ -18,10 +18,9 @@
           "raw": "{\n  \"student_id\": 2\n}"
         },
         "url": {
-          "raw": "http://localhost:8000/ai_buddy_greet",
-          "protocol": "http",
-          "host": ["localhost"],
-          "port": "8000",
+          "raw": "https://student-chatb.onrender.com/ai_buddy_greet",
+          "protocol": "https",
+          "host": ["student-chatb.onrender.com"],
           "path": ["ai_buddy_greet"]
         }
       },
@@ -39,10 +38,9 @@
           "raw": "{\n  \"student_id\": 2,\n  \"messages\": [\n    { \"role\": \"assistant\", \"content\": \"Hey! I am your learning buddy.\" },\n    { \"role\": \"user\", \"content\": \"Teach me Git basics.\" }\n  ]\n}"
         },
         "url": {
-          "raw": "http://localhost:8000/ai_buddy_chat",
-          "protocol": "http",
-          "host": ["localhost"],
-          "port": "8000",
+          "raw": "https://student-chatb.onrender.com/ai_buddy_chat",
+          "protocol": "https",
+          "host": ["student-chatb.onrender.com"],
           "path": ["ai_buddy_chat"]
         }
       },
